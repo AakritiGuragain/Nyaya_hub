@@ -1,0 +1,522 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+   	<meta name="description" content="नेपाल कानुन पत्रिका">
+	<meta name="keywords" content="नेपाल पत्रिका,कानून, कानून पत्रिका, मिसिल, पत्रिका, पत्रिका खोज,नजिर, नजिर खोज, सर्वोच्च अदालतका पत्रिका, Nepal Kanoon Patrika, Kanoon Patrica, faisala khoj, ">
+	<meta name="author" content="Sudarshan Singh">
+    <title>नेपाल कानून पत्रिका</title>
+					
+    <!-- Bootstrap Core CSS -->
+    <link rel="stylesheet" type="text/css" href="https://nkp.gov.np/assets/front/css/bootstrap-nkp.min.css">
+    <link rel="stylesheet" type="text/css" href="https://nkp.gov.np/assets/front/css/nkp.css">
+    <!-- Custom CSS -->
+    <link href="https://nkp.gov.np/assets/front/css/full-slider.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://nkp.gov.np/assets/front/css/tabulous.css">
+    <link rel="stylesheet" type="text/css" href="https://nkp.gov.np/assets/front/bower_components/chosen/chosen.min.css">
+    <script src="https://nkp.gov.np/assets/front/js/jquery.js"></script>
+
+    <!-- Bootstrap Core JavaScript -->
+    <script src="https://nkp.gov.np/assets/front/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="https://nkp.gov.np/assets/front/bower_components/chosen/chosen.jquery.js"></script>
+    <!-- Script to Activate the Carousel -->
+    <script>
+
+  
+  /* tooltip*/
+  $('[data-toggle="tooltip"]').tooltip(); 
+    $('.carousel').carousel({
+        interval: 5000 //changes the speed
+    })
+	
+    </script>
+    <script>
+   $(document).ready(function(){
+	   /*input mask*/
+	   $("#clickmedown").hide();
+	   $("#slide-out-div").hide();
+	  
+    $("#clickme").click(function(){
+		 $("#clickmedown").hide();
+		 $("#slide-out-div").show("slow");
+        $("#slide-out-div").animate({'height' : "100%",'top':"0px", }, "slow");
+		$("#clickmedown").show( "slow");
+		 $("#clickme").hide();
+		 
+    });
+    $("#clickmedown").click(function(){
+		 $("#slide-out-div").hide();
+        $("#clickmedown").hide();
+		$("#slide-out-div").animate({'height' : "100%",'top':"100%", }, "slow");
+		$("#clickme").show( "slow");
+    });
+	
+	 //chosen - improves select
+    $('[data-rel="chosen"],[rel="chosen"]').chosen();
+
+    //tabs
+    $('#myTab a:first').tab('show');
+    $('#myTab a').click(function (e) {
+        e.preventDefault();
+        $(this).tab('show');
+    });
+	
+	$('#searchBtn').click( function () {
+		var keywords = $('#s').val();
+		
+		if(keywords != '') {
+			$('#main-search').submit();
+		}
+	});
+
+});
+    </script>
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+    </head>
+
+    <body>
+	<!-- Navigation -->
+   <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+  <div class="container"> 
+    <!-- Brand and toggle get grouped for better mobile display -->
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+      <a class="navbar-brand" href="https://nkp.gov.np/"><strong>नेपाल कानून पत्रिका</strong></a> </div>
+    <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav">
+        <li ><a href="https://nkp.gov.np/home">गृहपृष्‍ठ</a></li>
+        <li ><a href="https://nkp.gov.np/advance_search">वृहत् खोज</a></li>
+        <li ><a href="https://nkp.gov.np/browse">नेकाप प्रत्येक वर्ष</a></li>
+        <li ><a href="https://nkp.gov.np/about_us">हाम्रो बारेमा</a></li>
+        <li ><a href="https://nkp.gov.np/aadesh/main">महत्त्वपूर्ण आदेशहरू</a></li>
+        <li ><a href="https://nkp.gov.np/nkppdf">ने.का.प.(पि.डि.फ)</a></li>
+         <li ><a href="https://nkp.gov.np/bulletin">बुलेटिन</a></li>
+
+         <<!--<li ><a href="https://nkp.gov.np/nkpold">नेकाप प्रत्येक वर्ष(PDF)</a></li>-->
+        <li 
+		 
+		class="current-menu-item"
+				><a href="#"
+				>सुझाव</a>
+      </ul>
+    </div>
+    <!-- /.navbar-collapse --> 
+  </div>
+  <!-- /.container --> 
+</nav>
+
+   <!-- Page Content -->
+
+<link rel="stylesheet" href="https://nkp.gov.np/assets/jquery-ui/jquery-ui.min.css" type="text/css" media="all"/>
+
+<script type="text/javascript" src="https://nkp.gov.np/assets/jquery-ui/jquery-ui.js"></script>
+
+<script src="https://nkp.gov.np/assets/js/jquery.maskedinput.min.js"></script>
+
+<script type="text/javascript">
+	$(document).ready( function() {
+		
+		
+		$('.masked_date_field').mask("9999/99/99");
+		
+		$('#pagination a').addClass('btn');
+				
+		$('#mudda_type').change( function() {
+			var el = $(this);
+			var cat_id = $(this).val();
+
+			if(cat_id) {
+				
+				//el.nextAll().remove();
+				
+				$.ajax({
+				  type: "POST",
+				  url: "https://nkp.gov.np/search/getListByCat",
+				  data: "ajax=true&cat_id="+cat_id,
+				  success: function(msg) {
+						$('#mudda_name').html(msg);
+						
+				  }
+				});
+			}
+		});
+		
+		$( "#judge" ).autocomplete({
+			source: "https://nkp.gov.np/search/search_judges",
+			minLength:1
+		});
+	});
+</script>
+
+
+<div class="row" id="chngclr">
+  <div class="container"> 
+    
+    <!--/row-->
+    
+    <div class="row bglogoicon"  style="margin-top:4%;">
+      <div class="col-md-12 decorebtm">
+        <h2  style="font-family:Kokila; font-size:26px; text-align:center"><strong>विस्तृत खोजी</strong></h2>
+        <form id="search-form" class="search-form clearfix" method="get" action="#">
+          <table class="searchitem" width="100%" cellpadding="5">
+            <tbody>
+              <tr>
+                <td width="15%"><label>मुद्दा नं:</label></td>
+                <td width="23%"><input name="mudda_number" type="text" value="" class="form-control" /></td>
+                <td width="4%">&nbsp;</td>
+                <td width="15%"><label>फैसला मिति: </label></td>
+                <td width="35%"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><input class="form-control masked_date_field" name="faisala_date_from"  id="faisala_date_from" type="text" value="" /></td>
+                      <td><label>देखि </label></td>
+                      <td><input class="form-control masked_date_field" name="faisala_date_to"  value="" id="faisala_date_to"  type="text"></td>
+                      <td><label> सम्म </label></td>
+                    </tr>
+                  </table></td>
+              </tr>
+              <tr>
+                <td><label>मुद्दाको किसिम:</label></td>
+                <td><select name="mudda_type" id="mudda_type"  class="form-control" >
+<option value="" selected="selected">-- छान्नुहोस् --</option>
+<option value="1">दुनियाबादी देवानी</option>
+<option value="2">सरकारबादी देवानी</option>
+<option value="3">दुनियावादी फौजदारी</option>
+<option value="4">सरकारवादी फौजदारी</option>
+<option value="5">रिट</option>
+<option value="6">निवेदन</option>
+<option value="7">विविध</option>
+</select></td>
+                <td>&nbsp;</td>
+                <td><label>मुद्दाको नाम:</label></td>
+                <td><select  class="form-control"name="mudda_name" id="mudda_name">
+                    <option value="">-- छान्‍नुहोस् --</option>
+                  </select></td>
+              </tr>
+              <tr>
+                <td><label>पक्ष:</label></td>
+                <td><input class="form-control" name="badi" value=""  type="text"></td>
+                <td>&nbsp;</td>
+                <td><label>विपक्ष:</label></td>
+                <td><input class="form-control" name="pratibadi" value=""  type="text"></td>
+              </tr>
+              <tr>
+                <td><label>न्यायाधीश:</label></td>
+                <td><input class="form-control" name="judge" id="judge" value=""  type="text"></td>
+                <td>&nbsp;</td>
+                <td><label>इजलासको नाम:</label></td>
+                <td><select name="ijlas_type" data-rel="chosen" class="form-control">
+<option value="" selected="selected">-- छान्नुहोस् --</option>
+<option value="8">सिङ्गल बेञ्च इजलास</option>
+<option value="9">एक न्यायाधीशको इजलास</option>
+<option value="6">फूल बेन्च इजलास</option>
+<option value="7">डिभिजन वेन्च इजलास</option>
+<option value="11">स्पेशल बेञ्च इजलास</option>
+<option value="10">तीन न्यायाधीशको इजलास</option>
+<option value="1">एकल इजलास</option>
+<option value="2">संयुक्त इजलास</option>
+<option value="3">पूर्ण इजलास</option>
+<option value="4">विशेष इजलास</option>
+<option value="5">वृहद पूर्ण इजलास</option>
+</select></td>
+              </tr>
+              <tr>
+                <td><label>निर्णय नं:</label></td>
+                <td><input class="form-control" name="nirnaya_number" value="" type="text"></td>
+                <td>&nbsp;</td>
+                <td><label>फैसलाको किसिमः</label></td>
+                <td><select name="faisala_type" data-rel="chosen" class="form-control">
+<option value="" selected="selected">-- छान्नुहोस् --</option>
+<option value="1">जारी</option>
+<option value="2">खारेज</option>
+<option value="4">सदर</option>
+<option value="5">उल्टी</option>
+<option value="6">बदर</option>
+<option value="7">१८८ को राय बदर</option>
+<option value="8">केही उल्टी</option>
+<option value="9">अन्य</option>
+<option value="10">विविध</option>
+<option value="11">भविश्यमा सरकारी जिम्मेवारीको पद नदिन लेखी पठाउने</option>
+<option value="12">सुरू सदर</option>
+<option value="13">पुनरावेदन अदालतमा फिर्ता</option>
+<option value="14">सुरू जिल्ला अदालतमा फिर्ता</option>
+<option value="15">निर्देशन जारी</option>
+<option value="16">सुरू कार्यालयमा पठाउने</option>
+<option value="17">रूलिङ कायम</option>
+<option value="18">डिभिजन वेञ्चमा पेस गर्नु</option>
+</select></td>
+              </tr>
+              <tr>
+              	<td><label>शब्दबाट:</label></td>
+                <td colspan="5"><input class="form-control" id="s" name="keywords" value=""  placeholder="खोज्‍न चाहेको शब्द नेपाली युनिकोडमा टाइप गर्नुहोला" type="text"></td>
+              </tr>
+              <tr>
+                <td><label>ने.का.प विवरण:</label></td>
+                <td colspan="4"><table width="70%" border="0" cellspacing="0" cellpadding="0">
+                                    <tr>
+                      <td width="3%"><label>भाग</label></td>
+                      <td width="20%"><input class="form-control" name="edition" value=""  type="text" /></td>
+                      <td width="5%"><label>साल</label></td>
+                      <td width="20%"><select name="year" data-rel="chosen" class="form-control">
+<option value="" selected="selected">-- छान्नुहोस् --</option>
+<option value="2082">२०८२</option>
+<option value="2081">२०८१</option>
+<option value="2080">२०८०</option>
+<option value="2079">२०७९</option>
+<option value="2078">२०७८</option>
+<option value="2077">२०७७</option>
+<option value="2076">२०७६</option>
+<option value="2075">२०७५</option>
+<option value="2074">२०७४</option>
+<option value="2073">२०७३</option>
+<option value="2072">२०७२</option>
+<option value="2071">२०७१</option>
+<option value="2070">२०७०</option>
+<option value="2069">२०६९</option>
+<option value="2068">२०६८</option>
+<option value="2067">२०६७</option>
+<option value="2066">२०६६</option>
+<option value="2065">२०६५</option>
+<option value="2064">२०६४</option>
+<option value="2063">२०६३</option>
+<option value="2062">२०६२</option>
+<option value="2061">२०६१</option>
+<option value="2060">२०६०</option>
+<option value="2059">२०५९</option>
+<option value="2058">२०५८</option>
+<option value="2057">२०५७</option>
+<option value="2056">२०५६</option>
+<option value="2055">२०५५</option>
+<option value="2054">२०५४</option>
+<option value="2053">२०५३</option>
+<option value="2052">२०५२</option>
+<option value="2051">२०५१</option>
+<option value="2050">२०५०</option>
+<option value="2049">२०४९</option>
+<option value="2048">२०४८</option>
+<option value="2047">२०४७</option>
+<option value="2046">२०४६</option>
+<option value="2045">२०४५</option>
+<option value="2044">२०४४</option>
+<option value="2043">२०४३</option>
+<option value="2042">२०४२</option>
+<option value="2041">२०४१</option>
+<option value="2040">२०४०</option>
+<option value="2039">२०३९</option>
+<option value="2038">२०३८</option>
+<option value="2037">२०३७</option>
+<option value="2036">२०३६</option>
+<option value="2035">२०३५</option>
+<option value="2034">२०३४</option>
+<option value="2033">२०३३</option>
+<option value="2032">२०३२</option>
+<option value="2031">२०३१</option>
+<option value="2030">२०३०</option>
+<option value="2029">२०२९</option>
+<option value="2028">२०२८</option>
+<option value="2027">२०२७</option>
+<option value="2026">२०२६</option>
+<option value="2025">२०२५</option>
+<option value="2024">२०२४</option>
+<option value="2023">२०२३</option>
+<option value="2022">२०२२</option>
+<option value="2021">२०२१</option>
+<option value="2020">२०२०</option>
+<option value="2019">२०१९</option>
+<option value="2018">२०१८</option>
+<option value="2017">२०१७</option>
+<option value="2016">२०१६</option>
+<option value="2015">२०१५</option>
+<option value="2014">२०१४</option>
+<option value="2013">२०१३</option>
+<option value="2012">२०१२</option>
+<option value="2011">२०११</option>
+<option value="2010">२०१०</option>
+<option value="2009">२००९</option>
+<option value="2008">२००८</option>
+<option value="2007">२००७</option>
+<option value="2006">२००६</option>
+<option value="2005">२००५</option>
+<option value="2004">२००४</option>
+<option value="2003">२००३</option>
+<option value="2002">२००२</option>
+<option value="2001">२००१</option>
+<option value="2000">२०००</option>
+<option value="1111">स्वर्ण शुभ जन्म महोत्सव</option>
+</select></td>
+                      <td width="6%"><label> महिना </label></td>
+                      <td width="20%"><select name="month" data-rel="chosen" class="form-control">
+<option value="" selected="selected">-- छान्नुहोस् --</option>
+<option value="1">बैशाख</option>
+<option value="2">जेष्ठ</option>
+<option value="3">असार</option>
+<option value="4">श्रावण</option>
+<option value="5">भाद्र</option>
+<option value="6">असोज</option>
+<option value="7">कार्तिक</option>
+<option value="8">मंसिर</option>
+<option value="9">पौस</option>
+<option value="10">माघ</option>
+<option value="11">फागुन</option>
+<option value="12">चैत्र</option>
+</select></td>
+                      <td width="6%"><label>अंक</label></td>
+                      <td width="20%"><select name="volume" data-rel="chosen" class="form-control">
+<option value="" selected="selected">-- छान्नुहोस् --</option>
+<option value="1">१</option>
+<option value="2">२</option>
+<option value="3">३</option>
+<option value="4">४</option>
+<option value="5">५</option>
+<option value="6">६</option>
+<option value="7">७</option>
+<option value="8">८</option>
+<option value="9">९</option>
+<option value="10">१०</option>
+<option value="11">११</option>
+<option value="12">१२</option>
+</select></td>
+                    </tr>
+                  </table></td>
+              </tr>
+              <tr>
+                <td colspan="4">&nbsp;</td>
+                <td><input  class="btn btn-info" name="Reset" value="खालि गर्नुहोस" type="Reset">
+                  &nbsp;&nbsp;&nbsp;&nbsp;
+                  <input  class="btn btn-success" name="Submit" value="खोज्‍नुहोस्" type="submit"></td>
+              </tr>
+            </tbody>
+          </table>
+        </form>
+      </div>
+    </div>
+    
+    <!--/end row--> 
+    
+  </div>
+</div>
+
+
+
+<div class="row">
+  <div class="container">
+    <div class="col-md-12">
+      <div class="col-md-8">
+        <div class="main-listing">
+        
+          
+	
+    
+        </div>
+      </div>
+      <!-- start of sidebar -->
+      <div class="row">
+<div class="col-md-4 para-sections">
+       <div class="col-md-12">
+            <h1 class="we-decore">भर्खरै प्रकाशित नजिरहरू</h1>
+            <ul class="articles">
+                            <li class="article-entry standard">
+                <h4><i class="glyphicon glyphicon-book"></i> <a href="https://nkp.gov.np/full_detail/10529">११४३४ - कर्तव्य ज्यान तथा गर्भपतनसम्बन्धी कसुर</a></h4>
+                <span class="article-meta">फैसला मिति : २०८१/०४/१६ | मुद्दा नं : ०७८-CR-०१४८</span> </li>
+                           <li class="article-entry standard">
+                <h4><i class="glyphicon glyphicon-book"></i> <a href="https://nkp.gov.np/full_detail/10528">११४३३ - परमादेशसमेत</a></h4>
+                <span class="article-meta">फैसला मिति : २०८१/०८/१७ | मुद्दा नं : ०७७-WO-००३५</span> </li>
+                           <li class="article-entry standard">
+                <h4><i class="glyphicon glyphicon-book"></i> <a href="https://nkp.gov.np/full_detail/10527">११४३२ - हालैको लिखत बकस पत्र बदर</a></h4>
+                <span class="article-meta">फैसला मिति : २०८१/०३/१८ | मुद्दा नं : ०७१-CI-१५९६</span> </li>
+                           <li class="article-entry standard">
+                <h4><i class="glyphicon glyphicon-book"></i> <a href="https://nkp.gov.np/full_detail/10526">११४३१ - अवैध तरिकाले बाघको छाला हड्डी ओसारपसार खरिद बिक्री ।</a></h4>
+                <span class="article-meta">फैसला मिति : २०८१/१०/०८ | मुद्दा नं : ०७५-CR-१९७४</span> </li>
+                           <li class="article-entry standard">
+                <h4><i class="glyphicon glyphicon-book"></i> <a href="https://nkp.gov.np/full_detail/10525">११४३० - उत्प्रेषण / परमादेश</a></h4>
+                <span class="article-meta">फैसला मिति : २०७७/११/२३ | मुद्दा नं : ०७५-WO-०५१७</span> </li>
+                         </ul>
+        
+        </div>
+        <div class="col-md-12">
+          <h2 class="title we-decore">धेरै हेरिएका नजिरहरु</h2>
+          <ul class="articles">
+            
+                         <li class="article-entry standard">
+              <h4><i class="glyphicon glyphicon-book"></i> <a href="https://nkp.gov.np/full_detail/8389">निर्णय नं: # ९३४६ - मानव बेचबिखन, बालविवाह, जबर्जस्ती करणी</a></h4>
+              <span class="article-meta">फैसला मिति : २०७१/१०/१९ | मुद्दा नं : ०६७-CR-१२८८</span> <!--<span class="like-count">५२२</span>--> </li>
+                       <li class="article-entry standard">
+              <h4><i class="glyphicon glyphicon-book"></i> <a href="https://nkp.gov.np/full_detail/8316">निर्णय नं: # ९३१७ - हालैदेखिको बकसपत्र लिखत बदर</a></h4>
+              <span class="article-meta">फैसला मिति : २०७१/०७/१९ | मुद्दा नं : ०६७-CI-०९०३</span> <!--<span class="like-count">५२२</span>--> </li>
+                       <li class="article-entry standard">
+              <h4><i class="glyphicon glyphicon-book"></i> <a href="https://nkp.gov.np/full_detail/8080">निर्णय नं: # ९२७४ - लागु औषध (नरफिन)</a></h4>
+              <span class="article-meta">फैसला मिति : २०७१/०५/०५ | मुद्दा नं : २०६७-CR-०९९२</span> <!--<span class="like-count">५२२</span>--> </li>
+                       <li class="article-entry standard">
+              <h4><i class="glyphicon glyphicon-book"></i> <a href="https://nkp.gov.np/full_detail/8079">निर्णय नं: # ९२७३ - मानाचामल</a></h4>
+              <span class="article-meta">फैसला मिति : २०७१/०५/०५ | मुद्दा नं : ०६८-CI-०२१६</span> <!--<span class="like-count">५२२</span>--> </li>
+                       <li class="article-entry standard">
+              <h4><i class="glyphicon glyphicon-book"></i> <a href="https://nkp.gov.np/full_detail/8363">निर्णय नं: # ९३१९ - उत्प्रेषण</a></h4>
+              <span class="article-meta">फैसला मिति : 2070/10/20 | मुद्दा नं : ०६९–WS–००३५</span> <!--<span class="like-count">५२२</span>--> </li>
+                     </ul>
+        </div>
+      </div>
+    </div>      <!-- end of sidebar --> 
+    </div>
+  </div>
+</div> 
+   <!-- Footer -->
+<footer id="hideprint">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <h3 class="title">कसरी खोज्‍ने ?</h3>
+        <div class="textwidget">
+          <p>यस सफ्टवेयरमा प्रवेश गरेपछि गृहपृष्ठ खुल्ने छ। गृहपृष्ठमा देखिने शब्दबाट फैसला खोज्नुहोस् भन्ने स्थानमा आफूले खोज्न चाहेअनुसारको कुनै शब्द नेपाली युनिकोड फन्टमा टाइप गर्नुहोस् । यसबाट खोजेअनुसारको फैसला प्राप्त गर्न नसकेमा वेबसाइटको दोस्रो शीर्षकमा रहेको <a href="http://supremecourt.gov.np/nkp/advance_search">वृहत् खोज</a> खोलेर विभिन्न किसिमले फैसला खोज्न सकिनेछ । त्यस अतिरिक्त प्रत्येक वर्षका नेकापहरू र हाम्रो बारेमा समेत हेर्न सक्नुहुनेछ । </p>
+          <p>हाल यो सफ्टवयेर परीक्षणका क्रममा रहेकाले <a href="http://supremecourt.gov.np/nkp/contact">सुझाव</a> शीर्षक खोली अमूल्य सुझावको अपेक्षा गरिएको छ ।</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <h3 class="title">महत्वपूर्ण लिंकहरु</h3>
+        <ul>
+          <li><a href="http://supremecourt.gov.np/" target="_blank">सर्वोच्च अदालत</a></li>
+          <li><a href="http://www.cll.org.np/" target="_blank">केन्द्रीय कानून पुस्तकालय</a></li>
+          <li><a href="http://supremecourt.gov.np/jed/" target="_blank">फैसला कार्यान्वयन निर्देशनालय </a></li>
+          <li><a href="http://njanepal.org.np/" target="_blank">राष्ट्रिय न्यायिक प्रतिष्ठान</a></li>
+          <li><a href="http://nepal.gov.np/" target="_blank">नेपाल सरकार</a></li>
+        </ul>
+      </div>
+      <div class="col-md-5">
+        <h3 class="title">सम्पादन तथा प्रकाशन समिति</h3>
+        <ul>
+          <li>  माननीय न्यायाधीश श्री हरिप्रसाद फुयाल - अध्यक्ष </li>
+		  <li>  माननीय न्यायाधीश श्री सुनिलकुमार पोखरेल  - सदस्य </li>
+          <li>  मुख्य रजिस्ट्रार श्री विमल पौडेल - सदस्य</li>
+		  <li> रजिस्ट्रार श्री मानबहादुर कार्की - सदस्य</li>
+           <li>नायब महान्यायाधिवक्ता श्री लोकराज पराजुली, प्रतिनिधि महान्यायाधिवक्ता कार्यालय - सदस्य</li>
+          <!-- <li>अधिवक्ता श्री रुद्रप्रसाद पोखरेल, कोषाध्यक्ष ,नेपाल बार एसोसिएसन - सदस्य</li> -->
+          <li>  वरिष्ठ अधिवक्त्ता श्री विजयप्रसाद मिश्र , अध्यक्ष ,नेपाल बार एसोसिएसन - सदस्य</li>
+          <li>  अधिवक्त्ता श्री रमणकुमार कर्ण, सचिव, सर्वोच्च अदालत बार एसोसिएसन  - सदस्य </li>
+         <li> प्रा. डा. श्री डि.एन. पराजुली,डिन,कानुन सङकाय, त्रिभुवन विश्वविद्यालय - सदस्य</li>
+          <li> सहरजिस्ट्रार श्री ------, सर्वोच्च अदालत -  सदस्य सचिव</li>
+        </ul>
+        <h3> सम्पादक: श्री काली बहादुर साम्यु लिम्बु </h3>
+      </div>
+    </div>
+    <div class="row" id="ftnote">
+      <div class="col-lg-12">
+        <p> Copyright © 2026. All Rights Reserved by Supreme Court of Nepal. <a href="https://nkp.gov.np/credits">Credits</a> </p>
+      </div>
+    </div>
+    <!-- /.row --> </div>
+</footer>
+</body>
+</html>
+<script id="f5_cspm">(function(){var f5_cspm={f5_p:'BGIELKGBJKOLDJPICNNJHNDNGBHOHICHOCIOICEHHICKPLHBPDALCBIMBPKODMIGGPFBJNOKAACDKCLOIFOADBPJAAOPCAGBDAHAMHDAOIKNDBKDCJNCIHCCEBAIOJHL',setCharAt:function(str,index,chr){if(index>str.length-1)return str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='f5avr1385333801aaaaaaaaaaaaaaaa_cspm_='+encodeURIComponent(cookie_val)+';path=/;'+'';}
+return;}}
+catch(err){return;}
+setTimeout(f5_cspm.wait_perf_data,100);return;},go:function(){var chunk=window.document.cookie.split(/\s*;\s*/);for(var i=0;i<chunk.length;++i){var pair=chunk[i].split(/\s*=\s*/);if(pair[0]=='f5_cspm'&&pair[1]=='1234')
+{var d=new Date();d.setTime(d.getTime()-1000);window.document.cookie='f5_cspm=;expires='+d.toUTCString()+';path=/;'+';';setTimeout(f5_cspm.wait_perf_data,100);}}}}
+f5_cspm.go();}());</script>

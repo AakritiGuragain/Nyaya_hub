@@ -1,0 +1,12 @@
+# src/application/prompts/__init__.py
+from .analyzer_prompts import DOCUMENT_AUDITOR_SYSTEM_PROMPT
+from .triage_prompts import INCIDENT_TRIAGE_SYSTEM_PROMPT, COURT_PLEADING_DRAFTER_PROMPT
+from .chat_prompts import LEGAL_CHAT_SYSTEM_PROMPT, TRIAGE_SENTINEL
+
+__all__ = [
+    "DOCUMENT_AUDITOR_SYSTEM_PROMPT",
+    "INCIDENT_TRIAGE_SYSTEM_PROMPT",
+    "COURT_PLEADING_DRAFTER_PROMPT",
+    "LEGAL_CHAT_SYSTEM_PROMPT",
+    "TRIAGE_SENTINEL",
+]
